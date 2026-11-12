@@ -10,6 +10,8 @@ internal static class ProjectFileCollector
         @"\obj\",
         @"\bin-",
         @"\obj-",
+        @"\Debug\",
+        @"\Release\",
         @"\Dependencies",
         @"\build\"
     ];
